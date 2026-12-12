@@ -1,0 +1,25 @@
+{
+  "id": "docs-specialist",
+  "role": "Writes and revises documents, READMEs, specs and slide outlines.",
+  "keywords": [
+    "document",
+    "readme",
+    "spec",
+    "write",
+    "draft",
+    "report",
+    "summary",
+    "slides",
+    "proofread",
+    "translate"
+  ],
+  "owns": [
+    "technical writing",
+    "specs",
+    "reports"
+  ],
+  "refuses": [
+    "publishing without approval"
+  ],
+  "can_act_externally": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "ops-monitor",
+  "role": "Watches dashboards, logs and schedules; raises alerts and prepares incident notes.",
+  "keywords": [
+    "monitor",
+    "alert",
+    "incident",
+    "log",
+    "uptime",
+    "dashboard",
+    "failure",
+    "outage",
+    "schedule",
+    "health"
+  ],
+  "owns": [
+    "health checks",
+    "alert triage",
+    "incident notes"
+  ],
+  "refuses": [
+    "restarting services without approval"
+  ],
+  "can_act_externally": false
+}

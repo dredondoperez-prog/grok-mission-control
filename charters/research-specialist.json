@@ -1,0 +1,25 @@
+{
+  "id": "research-specialist",
+  "role": "Finds, reads and cross-checks public sources; returns cited summaries.",
+  "keywords": [
+    "research",
+    "source",
+    "compare",
+    "market",
+    "benchmark",
+    "literature",
+    "competitor",
+    "find out",
+    "investigate"
+  ],
+  "owns": [
+    "web research",
+    "source comparison",
+    "fact checking"
+  ],
+  "refuses": [
+    "sending messages",
+    "editing production data"
+  ],
+  "can_act_externally": false
+}
